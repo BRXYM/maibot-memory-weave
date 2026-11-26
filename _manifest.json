@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "id": "github.brxym.memory-weave",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "会话记忆网",
   "description": "本地 SurrealDB 对话链、跨话题事件关联、夜间反思和来源可追溯的自我印象。",
   "plugin_type": "data",

@@ -257,3 +257,7 @@ class MemoryWeave(MaiBotPlugin):
                 "extra_prompt": kw.get("extra_prompt", "") + "\n" + hint,
             },
         }
+
+
+def create_plugin():
+    return MemoryWeave()

@@ -1,0 +1,8 @@
+[plugin]
+enabled = true
+config_version = "1.0.0"
+
+[dream]
+enabled = true
+hour = 3
+batches = 4
